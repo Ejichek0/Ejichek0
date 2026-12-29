@@ -1,5 +1,9 @@
 ## Hi there 👋
+### 🛠️ Tech Stack
 
+[![My Skills](https://skillicons.dev)](https://skillicons.dev)
+
+[![GitHub](https://shields.io)](https://github.com/Ejichek0)
 <!--
 **Ejichek0/Ejichek0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
