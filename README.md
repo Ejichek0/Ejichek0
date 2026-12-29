@@ -1,6 +1,6 @@
 ## Hi there 👋
 <div id="header" align="center">
-  <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="150"/>
+  <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="600" height="400"/>
 </div>
 <!--
 **Ejichek0/Ejichek0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
