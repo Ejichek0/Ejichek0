@@ -1,18 +1,15 @@
 ## Hi there 👋
 <div id="header" align="center">
-  <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="600" height="400"/>
+ <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="600" height="400"/>
 </div>
-<!--
-**Ejichek0/Ejichek0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div id="badges" align="center">
+ <a href="your-discord-URL">
+ <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord Badge"/>
+ </a>
+ <a href="your-youtube-URL">
+ <img src="https://img.shields.io/badge/YouTube-red?style=for-the-badge&logo=youtube&logoColor=white" alt="Youtube Badge"/>
+ </a>
+ <a href="your-twitter-URL">
+ <img src="https://img.shields.io/badge/Telegram-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="telegram Badge"/>
+ </a>
+</div>
