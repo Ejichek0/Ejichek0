@@ -1,5 +1,5 @@
 <div id="header" align="center">
-  <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="400" height="200"/>
+  <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="500" height="350"/>
 </div>
 
 <!--
