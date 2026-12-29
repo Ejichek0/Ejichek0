@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <div id="header" align="center">
   <img src="./Yui%20Hirasawa%20Smile%20GIF.gif" width="600" height="400"/>
 </div>
@@ -18,10 +16,13 @@
 </div>
 -->
 
-## :hammer_and_wrench: Languages and Tools :
+---
+
+### :hammer_and_wrench: Tech stack & Tools:
 
 <p align="left">
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=cs,visualstudio,unity,git,github" />
   </a>
 </p>
+
